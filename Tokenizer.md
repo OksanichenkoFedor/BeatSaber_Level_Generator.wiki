@@ -1,0 +1,1 @@
+In this project was created MultigrammTokenizer, which can be used to tokenize levels of BeatSaber. Also was created LangTokenizer, which can be used to tokenize texts on different languages. In notebook [Examples.ipynb](https://github.com/OksanichenkoFedor/BeatSaber_Level_Generator/blob/master/Examples.ipynb) you can find some examples of using a tokenizers.
