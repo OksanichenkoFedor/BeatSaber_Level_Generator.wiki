@@ -1,1 +1,1 @@
-Welcome to the BeatSaber_Level_Generator wiki!
+This is a project dedicated to the application of the "transformer" architecture to generate the BeatSaber level.
